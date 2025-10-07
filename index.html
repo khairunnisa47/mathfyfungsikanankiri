@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>mathfyfungsikanankiri</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Fungsi Komposisi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+        .tab-content {
+            display: none;
+        }
+        .tab-content.active {
+            display: block;
+        }
+        .tab-button.active {
+            background-color: #3b82f6;
+            color: white;
+        }
+        .math-expression {
+            font-family: 'Times New Roman', serif;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-pink-50 to-rose-100 min-h-screen">
+    <div class="container mx-auto px-4 py-8 max-w-6xl">
+        <!-- Header -->
+        <div class="text-center mb-8">
+            <h1 class="text-4xl font-bold text-gray-800 mb-2">📚 Fungsi Komposisi</h1>
+            <p class="text-lg text-blue-600 font-medium">Khairunnisa, S.Pd</p>
+        </div>
+
+        <!-- Tab Navigation -->
+        <div class="bg-white rounded-lg shadow-lg mb-6">
+            <div class="flex flex-wrap border-b">
+                <button class="tab-button px-6 py-4 font-semibold text-gray-600 hover:text-blue-600 border-b-2 border-transparent hover:border-blue-600 transition-all active" onclick="showTab('teori')">
+                    🎯 Teori Dasar
+                </button>
+                <button class="tab-button px-6 py-4 font-semibold text-gray-600 hover:text-blue-600 border-b-2 border-transparent hover:border-blue-600 transition-all" onclick="showTab('fungsi-kanan')">
+                    ➡️ Fungsi Kanan
+                </button>
+                <button class="tab-button px-6 py-4 font-semibold text-gray-600 hover:text-blue-600 border-b-2 border-transparent hover:border-blue-600 transition-all" onclick="showTab('fungsi-kiri')">
+                    ⬅️ Fungsi Kiri
+                </button>
+                <button class="tab-button px-6 py-4 font-semibold text-gray-600 hover:text-blue-600 border-b-2 border-transparent hover:border-blue-600 transition-all" onclick="showTab('contoh')">
+                    📝 Contoh Soal
+                </button>
+                <button class="tab-button px-6 py-4 font-semibold text-gray-600 hover:text-blue-600 border-b-2 border-transparent hover:border-blue-600 transition-all" onclick="showTab('latihan')">
+                    🏆 Latihan
+                </button>
+            </div>
+
+            <!-- Tab Content -->
+            <div class="p-6">
+                <!-- Teori Dasar -->
+                <div id="teori" class="tab-content active">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-4">🎯 Teori Dasar Fungsi Komposisi</h2>
+                    
+                    <div class="bg-blue-50 border-l-4 border-blue-500 p-4 mb-6">
+                        <h3 class="font-semibold text-blue-800 mb-2">Definisi:</h3>
+                        <p class="text-gray-700">Fungsi komposisi adalah operasi yang menggabungkan dua fungsi menjadi satu fungsi baru.</p>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="bg-white border rounded-lg p-4 shadow-sm">
+                            <h4 class="font-semibold text-gray-800 mb-3">Notasi Komposisi:</h4>
+                            <div class="math-expression text-lg text-center bg-gray-50 p-3 rounded">
+                                (f ∘ g)(x) = f(g(x))
+                            </div>
+                            <p class="text-sm text-gray-600 mt-2">Dibaca: "f komposisi g dari x"</p>
+                        </div>
+
+                        <div class="bg-white border rounded-lg p-4 shadow-sm">
+                            <h4 class="font-semibold text-gray-800 mb-3">Urutan Operasi:</h4>
+                            <ol class="list-decimal list-inside text-gray-700 space-y-1">
+                                <li>Hitung g(x) terlebih dahulu</li>
+                                <li>Substitusi hasil ke dalam f(x)</li>
+                                <li>Sederhanakan hasilnya</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <!-- Contoh Sederhana -->
+                    <div class="mt-6 bg-gradient-to-r from-blue-50 to-purple-50 border border-blue-200 rounded-lg p-6">
+                        <h4 class="font-semibold text-blue-800 mb-4">💡 Contoh Sederhana:</h4>
+                        
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div class="bg-white p-4 rounded-lg border">
+                                <h5 class="font-medium text-gray-800 mb-3">Diketahui:</h5>
+                                <div class="space-y-2 text-sm">
+                                    <p>f(x) = 2x + 1</p>
+                                    <p>g(x) = x - 3</p>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-white p-4 rounded-lg border">
+                                <h5 class="font-medium text-gray-800 mb-3">Hitung (f ∘ g)(x):</h5>
+                                <div class="space-y-2 text-sm">
+                                    <p><strong>Langkah 1:</strong> (f ∘ g)(x) = f(g(x))</p>
+                                    <p><strong>Langkah 2:</strong> g(x) = x - 3</p>
+                                    <p><strong>Langkah 3:</strong> f(x - 3) = 2(x - 3) + 1</p>
+                                    <p><strong>Langkah 4:</strong> = 2x - 6 + 1</p>
+                                    <p class="font-semibold text-blue-700">Hasil: (f ∘ g)(x) = 2x - 5</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-4 bg-blue-100 p-4 rounded-lg">
+                            <h5 class="font-medium text-blue-800 mb-2">🔍 Pembuktian dengan Nilai:</h5>
+                            <p class="text-sm text-blue-700">
+                                Untuk x = 5: g(5) = 5 - 3 = 2, kemudian f(2) = 2(2) + 1 = 5<br>
+                                Dengan rumus: (f ∘ g)(5) = 2(5) - 5 = 5 ✓
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Perbedaan f∘g dan g∘f -->
+                    <div class="mt-6 bg-gradient-to-r from-red-50 to-orange-50 border border-red-200 rounded-lg p-6">
+                        <h4 class="font-semibold text-red-800 mb-4">⚡ Mengapa f ∘ g ≠ g ∘ f?</h4>
+                        
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="bg-white p-4 rounded-lg border-l-4 border-red-500">
+                                <h5 class="font-medium text-red-700 mb-2">(f ∘ g)(x) = f(g(x))</h5>
+                                <div class="text-sm space-y-1">
+                                    <p>= f(x - 3)</p>
+                                    <p>= 2(x - 3) + 1</p>
+                                    <p class="font-semibold">= 2x - 5</p>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-white p-4 rounded-lg border-l-4 border-orange-500">
+                                <h5 class="font-medium text-orange-700 mb-2">(g ∘ f)(x) = g(f(x))</h5>
+                                <div class="text-sm space-y-1">
+                                    <p>= g(2x + 1)</p>
+                                    <p>= (2x + 1) - 3</p>
+                                    <p class="font-semibold">= 2x - 2</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-4 text-center">
+                            <p class="text-red-700 font-medium">2x - 5 ≠ 2x - 2, jadi f ∘ g ≠ g ∘ f</p>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 bg-yellow-50 border border-yellow-200 rounded-lg p-4">
+                        <h4 class="font-semibold text-yellow-800 mb-2">⚠️ Penting untuk Diingat:</h4>
+                        <ul class="list-disc list-inside text-yellow-700 space-y-1">
+                            <li>f ∘ g ≠ g ∘ f (tidak komutatif)</li>
+                            <li>Domain hasil komposisi bergantung pada domain kedua fungsi</li>
+                            <li>Fungsi dalam kurung dikerjakan terlebih dahulu</li>
+                            <li>Selalu periksa urutan operasi dengan teliti</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Fungsi Kanan -->
+                <div id="fungsi-kanan" class="tab-content">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-4">➡️ Mencari Fungsi Kanan</h2>
+                    
+                    <div class="bg-green-50 border-l-4 border-green-500 p-4 mb-6">
+                        <h3 class="font-semibold text-green-800 mb-2">Konsep:</h3>
+                        <p class="text-gray-700">Jika diketahui (f ∘ g)(x) dan f(x), maka kita dapat mencari g(x)</p>
+                    </div>
+
+                    <div class="bg-white border rounded-lg p-6 mb-6">
+                        <h4 class="font-semibold text-gray-800 mb-4">Langkah-langkah:</h4>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-start space-x-3">
+                                <span class="bg-blue-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">1</span>
+                                <div>
+                                    <p class="font-medium">Substitusi g(x) ke dalam f(x)</p>
+                                    <p class="text-gray-600 text-sm">Ganti x dalam f(x) dengan g(x)</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-3">
+                                <span class="bg-blue-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">2</span>
+                                <div>
+                                    <p class="font-medium">Samakan dengan (f ∘ g)(x)</p>
+                                    <p class="text-gray-600 text-sm">f(g(x)) = (f ∘ g)(x)</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-3">
+                                <span class="bg-blue-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">3</span>
+                                <div>
+                                    <p class="font-medium">Selesaikan persamaan untuk g(x)</p>
+                                    <p class="text-gray-600 text-sm">Isolasi g(x) dari persamaan yang terbentuk</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gray-50 border rounded-lg p-6">
+                        <h4 class="font-semibold text-gray-800 mb-3">Contoh:</h4>
+                        <div class="space-y-3">
+                            <p>Diketahui: f(x) = 2x + 1 dan (f ∘ g)(x) = 4x - 3</p>
+                            <p>Tentukan: g(x)</p>
+                            
+                            <div class="bg-white p-4 rounded border-l-4 border-green-500 mt-4">
+                                <p class="font-medium mb-2">Penyelesaian:</p>
+                                <div class="space-y-2 text-sm">
+                                    <p>Karena (f ∘ g)(x) = f(g(x)), maka:</p>
+                                    <p>f(g(x)) = 2·g(x) + 1</p>
+                                    <p>Karena (f ∘ g)(x) = 4x - 3, maka:</p>
+                                    <p>2·g(x) + 1 = 4x - 3</p>
+                                    <p>2·g(x) = 4x - 4</p>
+                                    <p>g(x) = 2x - 2</p>
+                                    <p class="font-semibold text-green-700">Jadi g(x) = 2x - 2</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fungsi Kiri -->
+                <div id="fungsi-kiri" class="tab-content">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-4">⬅️ Mencari Fungsi Kiri</h2>
+                    
+                    <div class="bg-purple-50 border-l-4 border-purple-500 p-4 mb-6">
+                        <h3 class="font-semibold text-purple-800 mb-2">Konsep:</h3>
+                        <p class="text-gray-700">Jika diketahui (f ∘ g)(x) dan g(x), maka kita dapat mencari f(x) menggunakan metode invers</p>
+                    </div>
+
+                    <!-- Tab untuk metode -->
+                    <div class="mb-6">
+                        <div class="flex border-b">
+                            <button class="method-tab px-4 py-2 font-medium text-purple-600 border-b-2 border-purple-600" onclick="showMethod('invers')">
+                                🔄 Metode Invers
+                            </button>
+                            <button class="method-tab px-4 py-2 font-medium text-gray-500 hover:text-purple-600" onclick="showMethod('substitusi')">
+                                📝 Metode Substitusi
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Metode Invers -->
+                    <div id="method-invers" class="method-content">
+                        <div class="bg-white border rounded-lg p-6 mb-6">
+                            <h4 class="font-semibold text-gray-800 mb-4">🔄 Metode Invers (Lebih Mudah!):</h4>
+                            
+                            <div class="space-y-4">
+                                <div class="flex items-start space-x-3">
+                                    <span class="bg-purple-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">1</span>
+                                    <div>
+                                        <p class="font-medium">Cari invers dari g(x)</p>
+                                        <p class="text-gray-600 text-sm">Misalkan y = g(x), lalu nyatakan x dalam y</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start space-x-3">
+                                    <span class="bg-purple-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">2</span>
+                                    <div>
+                                        <p class="font-medium">Substitusi g⁻¹(x) ke (f ∘ g)(x)</p>
+                                        <p class="text-gray-600 text-sm">Ganti x dengan g⁻¹(x) pada (f ∘ g)(x)</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start space-x-3">
+                                    <span class="bg-purple-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">3</span>
+                                    <div>
+                                        <p class="font-medium">Sederhanakan untuk mendapat f(x)</p>
+                                        <p class="text-gray-600 text-sm">Hasil akhir adalah f(x)</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-gradient-to-r from-purple-50 to-blue-50 border rounded-lg p-6 mb-6">
+                            <h4 class="font-semibold text-gray-800 mb-3">✨ Contoh dengan Metode Invers:</h4>
+                            <div class="space-y-3">
+                                <p><strong>Diketahui:</strong> g(x) = 2x - 3 dan (f ∘ g)(x) = 4x + 1</p>
+                                <p><strong>Tentukan:</strong> f(x)</p>
+                                
+                                <div class="bg-white p-4 rounded border-l-4 border-purple-500 mt-4">
+                                    <p class="font-medium mb-2">Penyelesaian:</p>
+                                    <div class="space-y-2 text-sm">
+                                        <p><strong>Langkah 1:</strong> Cari invers g(x)</p>
+                                        <p class="ml-4">y = 2x - 3</p>
+                                        <p class="ml-4">y + 3 = 2x</p>
+                                        <p class="ml-4">x = (y + 3)/2</p>
+                                        <p class="ml-4">Jadi g⁻¹(x) = (x + 3)/2</p>
+                                        
+                                        <p class="mt-3"><strong>Langkah 2:</strong> Substitusi ke (f ∘ g)(x)</p>
+                                        <p class="ml-4">f(x) = (f ∘ g)(g⁻¹(x))</p>
+                                        <p class="ml-4">f(x) = 4 · g⁻¹(x) + 1</p>
+                                        <p class="ml-4">f(x) = 4 · (x + 3)/2 + 1</p>
+                                        <p class="ml-4">f(x) = 2(x + 3) + 1</p>
+                                        <p class="ml-4">f(x) = 2x + 6 + 1</p>
+                                        <p class="ml-4 font-semibold text-purple-700">f(x) = 2x + 7</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Metode Substitusi -->
+                    <div id="method-substitusi" class="method-content hidden">
+                        <div class="bg-white border rounded-lg p-6 mb-6">
+                            <h4 class="font-semibold text-gray-800 mb-4">📝 Metode Substitusi:</h4>
+                            
+                            <div class="space-y-4">
+                                <div class="flex items-start space-x-3">
+                                    <span class="bg-gray-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">1</span>
+                                    <div>
+                                        <p class="font-medium">Misalkan f(x) = ax + b</p>
+                                        <p class="text-gray-600 text-sm">Bentuk umum fungsi linear</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start space-x-3">
+                                    <span class="bg-gray-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">2</span>
+                                    <div>
+                                        <p class="font-medium">Substitusi g(x) ke dalam f</p>
+                                        <p class="text-gray-600 text-sm">f(g(x)) = a·g(x) + b</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start space-x-3">
+                                    <span class="bg-gray-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">3</span>
+                                    <div>
+                                        <p class="font-medium">Samakan dengan (f ∘ g)(x)</p>
+                                        <p class="text-gray-600 text-sm">a·g(x) + b = (f ∘ g)(x)</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start space-x-3">
+                                    <span class="bg-gray-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">4</span>
+                                    <div>
+                                        <p class="font-medium">Tentukan nilai a dan b</p>
+                                        <p class="text-gray-600 text-sm">Dengan membandingkan koefisien</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-gray-50 border rounded-lg p-6">
+                            <h4 class="font-semibold text-gray-800 mb-3">Contoh dengan Metode Substitusi:</h4>
+                            <div class="space-y-3">
+                                <p>Diketahui: g(x) = x + 2 dan (f ∘ g)(x) = 3x + 5</p>
+                                <p>Tentukan: f(x)</p>
+                                
+                                <div class="bg-white p-4 rounded border-l-4 border-gray-500 mt-4">
+                                    <p class="font-medium mb-2">Penyelesaian:</p>
+                                    <div class="space-y-2 text-sm">
+                                        <p>Misalkan f(x) = ax + b</p>
+                                        <p>Maka f(g(x)) = f(x + 2) = a(x + 2) + b = ax + 2a + b</p>
+                                        <p>Karena (f ∘ g)(x) = 3x + 5</p>
+                                        <p>Maka: ax + 2a + b = 3x + 5</p>
+                                        <p>Membandingkan koefisien: a = 3 dan 2a + b = 5</p>
+                                        <p>Substitusi a = 3: 2(3) + b = 5 → b = -1</p>
+                                        <p class="font-semibold text-gray-700">Jadi f(x) = 3x - 1</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tips -->
+                    <div class="bg-yellow-50 border border-yellow-200 rounded-lg p-4 mt-6">
+                        <h4 class="font-semibold text-yellow-800 mb-2">💡 Tips Memilih Metode:</h4>
+                        <ul class="list-disc list-inside text-yellow-700 space-y-1 text-sm">
+                            <li><strong>Metode Invers:</strong> Lebih cepat dan mudah, terutama untuk fungsi linear</li>
+                            <li><strong>Metode Substitusi:</strong> Lebih sistematis, cocok untuk fungsi yang kompleks</li>
+                            <li>Kedua metode akan memberikan hasil yang sama</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Contoh Soal -->
+                <div id="contoh" class="tab-content">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-4">📝 Contoh Soal Lengkap</h2>
+                    
+                    <!-- Filter Tipe Soal -->
+                    <div class="mb-6">
+                        <div class="flex flex-wrap gap-2">
+                            <button class="filter-btn bg-blue-500 text-white px-4 py-2 rounded-lg text-sm font-medium" onclick="filterExamples('all')">
+                                📚 Semua Tipe
+                            </button>
+                            <button class="filter-btn bg-gray-200 text-gray-700 px-4 py-2 rounded-lg text-sm font-medium hover:bg-gray-300" onclick="filterExamples('linear')">
+                                📏 Linear
+                            </button>
+                            <button class="filter-btn bg-gray-200 text-gray-700 px-4 py-2 rounded-lg text-sm font-medium hover:bg-gray-300" onclick="filterExamples('quadratic')">
+                                📐 Kuadrat
+                            </button>
+                            <button class="filter-btn bg-gray-200 text-gray-700 px-4 py-2 rounded-lg text-sm font-medium hover:bg-gray-300" onclick="filterExamples('mixed')">
+                                🔄 Campuran
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-6">
+                        <!-- Contoh 1: Linear - Fungsi Kanan -->
+                        <div class="example-item bg-white border rounded-lg p-6 shadow-sm" data-type="linear">
+                            <h3 class="font-semibold text-gray-800 mb-3 flex items-center">
+                                <span class="bg-blue-500 text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold mr-3">1</span>
+                                Fungsi Linear - Mencari Fungsi Kanan
+                            </h3>
+                            <div class="bg-gray-50 p-4 rounded mb-4">
+                                <p class="font-medium">Soal:</p>
+                                <p>Diketahui f(x) = 2x + 1 dan (f ∘ g)(x) = 4x - 3</p>
+                                <p>Tentukan g(x)!</p>
+                            </div>
+                            
+                            <div class="bg-blue-50 p-4 rounded">
+                                <p class="font-medium mb-2">Penyelesaian:</p>
+                                <div class="space-y-2 text-sm">
+                                    <p>Karena (f ∘ g)(x) = f(g(x)), maka:</p>
+                                    <p>f(g(x)) = 2·g(x) + 1</p>
+                                    <p>Karena (f ∘ g)(x) = 4x - 3, maka:</p>
+                                    <p>2·g(x) + 1 = 4x - 3</p>
+                                    <p>2·g(x) = 4x - 4</p>
+                                    <p>g(x) = 2x - 2</p>
+                                    <p class="font-semibold text-blue-700">Jadi g(x) = 2x - 2</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Contoh 2: Linear - Fungsi Kiri dengan Invers -->
+                        <div class="example-item bg-white border rounded-lg p-6 shadow-sm" data-type="linear">
+                            <h3 class="font-semibold text-gray-800 mb-3 flex items-center">
+                                <span class="bg-purple-500 text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold mr-3">2</span>
+                                Fungsi Linear - Mencari Fungsi Kiri (Metode Invers)
+                            </h3>
+                            <div class="bg-gray-50 p-4 rounded mb-4">
+                                <p class="font-medium">Soal:</p>
+                                <p>Diketahui g(x) = 3x - 2 dan (f ∘ g)(x) = 6x + 1</p>
+                                <p>Tentukan f(x)!</p>
+                            </div>
+                            
+                            <div class="bg-purple-50 p-4 rounded">
+                                <p class="font-medium mb-2">Penyelesaian dengan Metode Invers:</p>
+                                <div class="space-y-2 text-sm">
+                                    <p><strong>Langkah 1:</strong> Cari invers g(x)</p>
+                                    <p class="ml-4">y = 3x - 2 → x = (y + 2)/3</p>
+                                    <p class="ml-4">Jadi g⁻¹(x) = (x + 2)/3</p>
+                                    
+                                    <p><strong>Langkah 2:</strong> Substitusi ke (f ∘ g)(x)</p>
+                                    <p class="ml-4">f(x) = (f ∘ g)(g⁻¹(x))</p>
+                                    <p class="ml-4">f(x) = 6 · g⁻¹(x) + 1</p>
+                                    <p class="ml-4">f(x) = 6 · (x + 2)/3 + 1</p>
+                                    <p class="ml-4">f(x) = 2(x + 2) + 1</p>
+                                    <p class="ml-4">f(x) = 2x + 4 + 1</p>
+                                    <p class="ml-4 font-semibold text-purple-700">f(x) = 2x + 5</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Contoh 3: Kuadrat - Fungsi Kanan -->
+                        <div class="example-item bg-white border rounded-lg p-6 shadow-sm" data-type="quadratic">
+                            <h3 class="font-semibold text-gray-800 mb-3 flex items-center">
+                                <span class="bg-green-500 text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold mr-3">3</span>
+                                Fungsi Kuadrat - Mencari Fungsi Kanan
+                            </h3>
+                            <div class="bg-gray-50 p-4 rounded mb-4">
+                                <p class="font-medium">Soal:</p>
+                                <p>Diketahui f(x) = x² + 2x dan (f ∘ g)(x) = x² + 6x + 8</p>
+                                <p>Tentukan g(x)!</p>
+                            </div>
+                            
+                            <div class="bg-green-50 p-4 rounded">
+                                <p class="font-medium mb-2">Penyelesaian:</p>
+                                <div class="space-y-2 text-sm">
+                                    <p>Misalkan g(x) = x + a (bentuk linear)</p>
+                                    <p>Maka f(g(x)) = f(x + a) = (x + a)² + 2(x + a)</p>
+                                    <p>= x² + 2ax + a² + 2x + 2a</p>
+                                    <p>= x² + (2a + 2)x + (a² + 2a)</p>
+                                    
+                                    <p>Karena (f ∘ g)(x) = x² + 6x + 8, maka:</p>
+                                    <p>• Koefisien x: 2a + 2 = 6 → a = 2</p>
+                                    <p>• Konstanta: a² + 2a = 8 → 4 + 4 = 8 ✓</p>
+                                    
+                                    <p class="font-semibold text-green-700">Jadi g(x) = x + 2</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Contoh 4: Kuadrat - Fungsi Kiri -->
+                        <div class="example-item bg-white border rounded-lg p-6 shadow-sm" data-type="quadratic">
+                            <h3 class="font-semibold text-gray-800 mb-3 flex items-center">
+                                <span class="bg-orange-500 text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold mr-3">4</span>
+                                Fungsi Kuadrat - Mencari Fungsi Kiri
+                            </h3>
+                            <div class="bg-gray-50 p-4 rounded mb-4">
+                                <p class="font-medium">Soal:</p>
+                                <p>Diketahui g(x) = x + 1 dan (f ∘ g)(x) = x² + 4x + 7</p>
+                                <p>Tentukan f(x)!</p>
+                            </div>
+                            
+                            <div class="bg-orange-50 p-4 rounded">
+                                <p class="font-medium mb-2">Penyelesaian dengan Metode Invers:</p>
+                                <div class="space-y-2 text-sm">
+                                    <p><strong>Langkah 1:</strong> Cari invers g(x)</p>
+                                    <p class="ml-4">y = x + 1 → x = y - 1</p>
+                                    <p class="ml-4">Jadi g⁻¹(x) = x - 1</p>
+                                    
+                                    <p><strong>Langkah 2:</strong> Substitusi ke (f ∘ g)(x)</p>
+                                    <p class="ml-4">f(x) = (f ∘ g)(g⁻¹(x))</p>
+                                    <p class="ml-4">f(x) = (x - 1)² + 4(x - 1) + 7</p>
+                                    <p class="ml-4">f(x) = x² - 2x + 1 + 4x - 4 + 7</p>
+                                    <p class="ml-4">f(x) = x² + 2x + 4</p>
+                                    <p class="ml-4 font-semibold text-orange-700">f(x) = x² + 2x + 4</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Contoh 5: Campuran - Linear ke Kuadrat -->
+                        <div class="example-item bg-white border rounded-lg p-6 shadow-sm" data-type="mixed">
+                            <h3 class="font-semibold text-gray-800 mb-3 flex items-center">
+                                <span class="bg-red-500 text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold mr-3">5</span>
+                                Campuran - Linear ke Kuadrat
+                            </h3>
+                            <div class="bg-gray-50 p-4 rounded mb-4">
+                                <p class="font-medium">Soal:</p>
+                                <p>Diketahui f(x) = x² dan (f ∘ g)(x) = 4x² - 4x + 1</p>
+                                <p>Tentukan g(x)!</p>
+                            </div>
+                            
+                            <div class="bg-red-50 p-4 rounded">
+                                <p class="font-medium mb-2">Penyelesaian:</p>
+                                <div class="space-y-2 text-sm">
+                                    <p>Karena f(x) = x², maka f(g(x)) = (g(x))²</p>
+                                    <p>Jadi (g(x))² = 4x² - 4x + 1</p>
+                                    
+                                    <p>Perhatikan bahwa 4x² - 4x + 1 = (2x - 1)²</p>
+                                    <p>Maka (g(x))² = (2x - 1)²</p>
+                                    <p>Sehingga g(x) = ±(2x - 1)</p>
+                                    
+                                    <p class="font-semibold text-red-700">Jadi g(x) = 2x - 1 atau g(x) = -(2x - 1) = -2x + 1</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Contoh 6: Campuran - Kuadrat ke Linear -->
+                        <div class="example-item bg-white border rounded-lg p-6 shadow-sm" data-type="mixed">
+                            <h3 class="font-semibold text-gray-800 mb-3 flex items-center">
+                                <span class="bg-indigo-500 text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold mr-3">6</span>
+                                Campuran - Kuadrat ke Linear
+                            </h3>
+                            <div class="bg-gray-50 p-4 rounded mb-4">
+                                <p class="font-medium">Soal:</p>
+                                <p>Diketahui g(x) = x² - 1 dan (f ∘ g)(x) = 2x² + 3</p>
+                                <p>Tentukan f(x)!</p>
+                            </div>
+                            
+                            <div class="bg-indigo-50 p-4 rounded">
+                                <p class="font-medium mb-2">Penyelesaian dengan Metode Substitusi:</p>
+                                <div class="space-y-2 text-sm">
+                                    <p>Misalkan y = g(x) = x² - 1</p>
+                                    <p>Maka x² = y + 1</p>
+                                    
+                                    <p>Substitusi ke (f ∘ g)(x):</p>
+                                    <p>f(y) = 2x² + 3 = 2(y + 1) + 3</p>
+                                    <p>f(y) = 2y + 2 + 3</p>
+                                    <p>f(y) = 2y + 5</p>
+                                    
+                                    <p class="font-semibold text-indigo-700">Jadi f(x) = 2x + 5</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Contoh 7: Pecahan -->
+                        <div class="example-item bg-white border rounded-lg p-6 shadow-sm" data-type="mixed">
+                            <h3 class="font-semibold text-gray-800 mb-3 flex items-center">
+                                <span class="bg-pink-500 text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold mr-3">7</span>
+                                Fungsi Pecahan
+                            </h3>
+                            <div class="bg-gray-50 p-4 rounded mb-4">
+                                <p class="font-medium">Soal:</p>
+                                <p>Diketahui f(x) = 1/x dan g(x) = 2x + 1</p>
+                                <p>Tentukan (f ∘ g)(x)!</p>
+                            </div>
+                            
+                            <div class="bg-pink-50 p-4 rounded">
+                                <p class="font-medium mb-2">Penyelesaian:</p>
+                                <div class="space-y-2 text-sm">
+                                    <p>(f ∘ g)(x) = f(g(x))</p>
+                                    <p>= f(2x + 1)</p>
+                                    <p>= 1/(2x + 1)</p>
+                                    
+                                    <p class="font-semibold text-pink-700">Jadi (f ∘ g)(x) = 1/(2x + 1)</p>
+                                    <p class="text-xs text-pink-600">Syarat: x ≠ -1/2</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Contoh 8: Akar -->
+                        <div class="example-item bg-white border rounded-lg p-6 shadow-sm" data-type="mixed">
+                            <h3 class="font-semibold text-gray-800 mb-3 flex items-center">
+                                <span class="bg-teal-500 text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold mr-3">8</span>
+                                Fungsi Akar
+                            </h3>
+                            <div class="bg-gray-50 p-4 rounded mb-4">
+                                <p class="font-medium">Soal:</p>
+                                <p>Diketahui f(x) = √x dan g(x) = x² + 4</p>
+                                <p>Tentukan (f ∘ g)(x)!</p>
+                            </div>
+                            
+                            <div class="bg-teal-50 p-4 rounded">
+                                <p class="font-medium mb-2">Penyelesaian:</p>
+                                <div class="space-y-2 text-sm">
+                                    <p>(f ∘ g)(x) = f(g(x))</p>
+                                    <p>= f(x² + 4)</p>
+                                    <p>= √(x² + 4)</p>
+                                    
+                                    <p class="font-semibold text-teal-700">Jadi (f ∘ g)(x) = √(x² + 4)</p>
+                                    <p class="text-xs text-teal-600">Domain: semua bilangan real (karena x² + 4 > 0)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Latihan -->
+                <div id="latihan" class="tab-content">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-4">🏆 Soal Latihan</h2>
+                    
+                    <!-- Filter Level -->
+                    <div class="mb-6">
+                        <div class="flex flex-wrap gap-2">
+                            <button class="level-btn bg-green-500 text-white px-4 py-2 rounded-lg text-sm font-medium" onclick="filterLevel('all')">
+                                📚 Semua Level
+                            </button>
+                            <button class="level-btn bg-gray-200 text-gray-700 px-4 py-2 rounded-lg text-sm font-medium hover:bg-gray-300" onclick="filterLevel('mudah')">
+                                😊 Mudah
+                            </button>
+                            <button class="level-btn bg-gray-200 text-gray-700 px-4 py-2 rounded-lg text-sm font-medium hover:bg-gray-300" onclick="filterLevel('sedang')">
+                                🤔 Sedang
+                            </button>
+                            <button class="level-btn bg-gray-200 text-gray-700 px-4 py-2 rounded-lg text-sm font-medium hover:bg-gray-300" onclick="filterLevel('sulit')">
+                                🔥 Sulit
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-6">
+                        <!-- Soal 1: Mudah - Linear Kanan -->
+                        <div class="exercise-item bg-white border rounded-lg p-6 shadow-sm" data-level="mudah">
+                            <h3 class="font-semibold text-gray-800 mb-3 flex items-center">
+                                <span class="bg-green-500 text-white px-2 py-1 rounded text-xs mr-2">MUDAH</span>
+                                Soal 1: Mencari Fungsi Kanan (Linear)
+                            </h3>
+                            <div class="bg-yellow-50 p-4 rounded mb-4">
+                                <p>Diketahui f(x) = 3x - 2 dan (f ∘ g)(x) = 6x + 1</p>
+                                <p class="font-medium">Tentukan g(x)!</p>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Jawaban Anda:</label>
+                                <input type="text" id="answer1" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500" placeholder="Masukkan jawaban dalam bentuk ax + b">
+                            </div>
+                            
+                            <button onclick="checkAnswer(1)" class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-2 rounded-lg font-medium transition-colors">
+                                Periksa Jawaban
+                            </button>
+                            
+                            <div id="result1" class="mt-4 hidden"></div>
+                        </div>
+
+                        <!-- Soal 2: Mudah - Linear Kiri -->
+                        <div class="exercise-item bg-white border rounded-lg p-6 shadow-sm" data-level="mudah">
+                            <h3 class="font-semibold text-gray-800 mb-3 flex items-center">
+                                <span class="bg-green-500 text-white px-2 py-1 rounded text-xs mr-2">MUDAH</span>
+                                Soal 2: Mencari Fungsi Kiri (Linear)
+                            </h3>
+                            <div class="bg-yellow-50 p-4 rounded mb-4">
+                                <p>Diketahui g(x) = x - 3 dan (f ∘ g)(x) = 2x + 1</p>
+                                <p class="font-medium">Tentukan f(x)!</p>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Jawaban Anda:</label>
+                                <input type="text" id="answer2" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500" placeholder="Masukkan jawaban dalam bentuk ax + b">
+                            </div>
+                            
+                            <button onclick="checkAnswer(2)" class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-2 rounded-lg font-medium transition-colors">
+                                Periksa Jawaban
+                            </button>
+                            
+                            <div id="result2" class="mt-4 hidden"></div>
+                        </div>
+
+                        <!-- Soal 3: Mudah - Linear Kanan 2 -->
+                        <div class="exercise-item bg-white border rounded-lg p-6 shadow-sm" data-level="mudah">
+                            <h3 class="font-semibold text-gray-800 mb-3 flex items-center">
+                                <span class="bg-green-500 text-white px-2 py-1 rounded text-xs mr-2">MUDAH</span>
+                                Soal 3: Mencari Fungsi Kanan (Linear)
+                            </h3>
+                            <div class="bg-yellow-50 p-4 rounded mb-4">
+                                <p>Diketahui f(x) = 4x + 3 dan (f ∘ g)(x) = 8x - 1</p>
+                                <p class="font-medium">Tentukan g(x)!</p>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Jawaban Anda:</label>
+                                <input type="text" id="answer3" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500" placeholder="Masukkan jawaban dalam bentuk ax + b">
+                            </div>
+                            
+                            <button onclick="checkAnswer(3)" class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-2 rounded-lg font-medium transition-colors">
+                                Periksa Jawaban
+                            </button>
+                            
+                            <div id="result3" class="mt-4 hidden"></div>
+                        </div>
+
+                        <!-- Soal 4: Mudah - Linear Kiri 2 -->
+                        <div class="exercise-item bg-white border rounded-lg p-6 shadow-sm" data-level="mudah">
+                            <h3 class="font-semibold text-gray-800 mb-3 flex items-center">
+                                <span class="bg-green-500 text-white px-2 py-1 rounded text-xs mr-2">MUDAH</span>
+                                Soal 4: Mencari Fungsi Kiri (Linear)
+                            </h3>
+                            <div class="bg-yellow-50 p-4 rounded mb-4">
+                                <p>Diketahui g(x) = 2x + 1 dan (f ∘ g)(x) = 4x + 7</p>
+                                <p class="font-medium">Tentukan f(x)!</p>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Jawaban Anda:</label>
+                                <input type="text" id="answer4" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500" placeholder="Masukkan jawaban dalam bentuk ax + b">
+                            </div>
+                            
+                            <button onclick="checkAnswer(4)" class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-2 rounded-lg font-medium transition-colors">
+                                Periksa Jawaban
+                            </button>
+                            
+                            <div id="result4" class="mt-4 hidden"></div>
+                        </div>
+
+                        <!-- Soal 5: Sedang - Kuadrat Kanan -->
+                        <div class="exercise-item bg-white border rounded-lg p-6 shadow-sm" data-level="sedang">
+                            <h3 class="font-semibold text-gray-800 mb-3 flex items-center">
+                                <span class="bg-yellow-500 text-white px-2 py-1 rounded text-xs mr-2">SEDANG</span>
+                                Soal 5: Mencari Fungsi Kanan (Kuadrat)
+                            </h3>
+                            <div class="bg-yellow-50 p-4 rounded mb-4">
+                                <p>Diketahui f(x) = x² + 1 dan (f ∘ g)(x) = 4x² + 4x + 2</p>
+                                <p class="font-medium">Tentukan g(x)!</p>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Jawaban Anda:</label>
+                                <input type="text" id="answer5" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500" placeholder="Masukkan jawaban dalam bentuk ax + b">
+                            </div>
+                            
+                            <button onclick="checkAnswer(5)" class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-2 rounded-lg font-medium transition-colors">
+                                Periksa Jawaban
+                            </button>
+                            
+                            <div id="result5" class="mt-4 hidden"></div>
+                        </div>
+
+                        <!-- Soal 6: Sedang - Kuadrat Kiri -->
+                        <div class="exercise-item bg-white border rounded-lg p-6 shadow-sm" data-level="sedang">
+                            <h3 class="font-semibold text-gray-800 mb-3 flex items-center">
+                                <span class="bg-yellow-500 text-white px-2 py-1 rounded text-xs mr-2">SEDANG</span>
+                                Soal 6: Mencari Fungsi Kiri (Kuadrat)
+                            </h3>
+                            <div class="bg-yellow-50 p-4 rounded mb-4">
+                                <p>Diketahui g(x) = x - 2 dan (f ∘ g)(x) = x² - 2x + 5</p>
+                                <p class="font-medium">Tentukan f(x)!</p>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Jawaban Anda:</label>
+                                <input type="text" id="answer6" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500" placeholder="Masukkan jawaban dalam bentuk x² + ax + b">
+                            </div>
+                            
+                            <button onclick="checkAnswer(6)" class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-2 rounded-lg font-medium transition-colors">
+                                Periksa Jawaban
+                            </button>
+                            
+                            <div id="result6" class="mt-4 hidden"></div>
+                        </div>
+
+                        <!-- Soal 7: Sedang - Linear dengan Koefisien Negatif -->
+                        <div class="exercise-item bg-white border rounded-lg p-6 shadow-sm" data-level="sedang">
+                            <h3 class="font-semibold text-gray-800 mb-3 flex items-center">
+                                <span class="bg-yellow-500 text-white px-2 py-1 rounded text-xs mr-2">SEDANG</span>
+                                Soal 7: Mencari Fungsi Kiri (Koefisien Negatif)
+                            </h3>
+                            <div class="bg-yellow-50 p-4 rounded mb-4">
+                                <p>Diketahui g(x) = -2x + 3 dan (f ∘ g)(x) = -4x + 11</p>
+                                <p class="font-medium">Tentukan f(x)!</p>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Jawaban Anda:</label>
+                                <input type="text" id="answer7" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500" placeholder="Masukkan jawaban dalam bentuk ax + b">
+                            </div>
+                            
+                            <button onclick="checkAnswer(7)" class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-2 rounded-lg font-medium transition-colors">
+                                Periksa Jawaban
+                            </button>
+                            
+                            <div id="result7" class="mt-4 hidden"></div>
+                        </div>
+
+                        <!-- Soal 8: Sulit - Campuran -->
+                        <div class="exercise-item bg-white border rounded-lg p-6 shadow-sm" data-level="sulit">
+                            <h3 class="font-semibold text-gray-800 mb-3 flex items-center">
+                                <span class="bg-red-500 text-white px-2 py-1 rounded text-xs mr-2">SULIT</span>
+                                Soal 8: Mencari Fungsi Kanan (Campuran)
+                            </h3>
+                            <div class="bg-yellow-50 p-4 rounded mb-4">
+                                <p>Diketahui f(x) = x² - 3x dan (f ∘ g)(x) = x² + 2x - 8</p>
+                                <p class="font-medium">Tentukan g(x)!</p>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Jawaban Anda:</label>
+                                <input type="text" id="answer8" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500" placeholder="Masukkan jawaban dalam bentuk ax + b">
+                            </div>
+                            
+                            <button onclick="checkAnswer(8)" class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-2 rounded-lg font-medium transition-colors">
+                                Periksa Jawaban
+                            </button>
+                            
+                            <div id="result8" class="mt-4 hidden"></div>
+                        </div>
+
+                        <!-- Soal 9: Sulit - Kuadrat Kompleks -->
+                        <div class="exercise-item bg-white border rounded-lg p-6 shadow-sm" data-level="sulit">
+                            <h3 class="font-semibold text-gray-800 mb-3 flex items-center">
+                                <span class="bg-red-500 text-white px-2 py-1 rounded text-xs mr-2">SULIT</span>
+                                Soal 9: Mencari Fungsi Kiri (Kuadrat Kompleks)
+                            </h3>
+                            <div class="bg-yellow-50 p-4 rounded mb-4">
+                                <p>Diketahui g(x) = x² + 2x dan (f ∘ g)(x) = 2x² + 4x - 1</p>
+                                <p class="font-medium">Tentukan f(x)!</p>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Jawaban Anda:</label>
+                                <input type="text" id="answer9" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500" placeholder="Masukkan jawaban dalam bentuk ax + b">
+                            </div>
+                            
+                            <button onclick="checkAnswer(9)" class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-2 rounded-lg font-medium transition-colors">
+                                Periksa Jawaban
+                            </button>
+                            
+                            <div id="result9" class="mt-4 hidden"></div>
+                        </div>
+
+                        <!-- Soal 10: Sulit - Tantangan Akhir -->
+                        <div class="exercise-item bg-white border rounded-lg p-6 shadow-sm" data-level="sulit">
+                            <h3 class="font-semibold text-gray-800 mb-3 flex items-center">
+                                <span class="bg-red-500 text-white px-2 py-1 rounded text-xs mr-2">SULIT</span>
+                                Soal 10: Tantangan Akhir
+                            </h3>
+                            <div class="bg-yellow-50 p-4 rounded mb-4">
+                                <p>Diketahui f(x) = 2x² + x - 1 dan (f ∘ g)(x) = 8x² + 6x + 1</p>
+                                <p class="font-medium">Tentukan g(x)!</p>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Jawaban Anda:</label>
+                                <input type="text" id="answer10" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500" placeholder="Masukkan jawaban dalam bentuk ax + b">
+                            </div>
+                            
+                            <button onclick="checkAnswer(10)" class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-2 rounded-lg font-medium transition-colors">
+                                Periksa Jawaban
+                            </button>
+                            
+                            <div id="result10" class="mt-4 hidden"></div>
+                        </div>
+                    </div>
+
+                    <!-- Progress -->
+                    <div class="mt-8 bg-white border rounded-lg p-6 shadow-sm">
+                        <h3 class="font-semibold text-gray-800 mb-3">📊 Progress Latihan</h3>
+                        <div class="grid md:grid-cols-3 gap-4 mb-4">
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-green-500" id="easy-score">0</div>
+                                <div class="text-sm text-gray-600">Mudah (4 soal)</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-yellow-500" id="medium-score">0</div>
+                                <div class="text-sm text-gray-600">Sedang (3 soal)</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-red-500" id="hard-score">0</div>
+                                <div class="text-sm text-gray-600">Sulit (3 soal)</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="flex-1 bg-gray-200 rounded-full h-4">
+                                <div id="progress-bar" class="bg-green-500 h-4 rounded-full transition-all duration-500" style="width: 0%"></div>
+                            </div>
+                            <span id="progress-text" class="text-sm font-medium text-gray-600">0/10 Selesai</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let correctAnswers = 0;
+        let easyScore = 0;
+        let mediumScore = 0;
+        let hardScore = 0;
+        const totalQuestions = 10;
+
+        function showTab(tabName) {
+            // Hide all tab contents
+            const tabContents = document.querySelectorAll('.tab-content');
+            tabContents.forEach(content => {
+                content.classList.remove('active');
+            });
+
+            // Remove active class from all tab buttons
+            const tabButtons = document.querySelectorAll('.tab-button');
+            tabButtons.forEach(button => {
+                button.classList.remove('active');
+            });
+
+            // Show selected tab content
+            document.getElementById(tabName).classList.add('active');
+
+            // Add active class to clicked tab button
+            event.target.classList.add('active');
+        }
+
+        function checkAnswer(questionNumber) {
+            const answers = {
+                1: '2x + 1',        // g(x) = 2x + 1
+                2: '2x + 7',        // f(x) = 2x + 7
+                3: '2x - 1',        // g(x) = 2x - 1
+                4: '2x + 5',        // f(x) = 2x + 5
+                5: '2x + 1',        // g(x) = 2x + 1
+                6: 'x² + 2x + 5',   // f(x) = x² + 2x + 5
+                7: '2x + 5',        // f(x) = 2x + 5
+                8: 'x + 1',         // g(x) = x + 1
+                9: '2x - 1',        // f(x) = 2x - 1
+                10: '2x + 1'        // g(x) = 2x + 1
+            };
+
+            const levels = {
+                1: 'mudah', 2: 'mudah', 3: 'mudah', 4: 'mudah',
+                5: 'sedang', 6: 'sedang', 7: 'sedang',
+                8: 'sulit', 9: 'sulit', 10: 'sulit'
+            };
+
+            const userAnswer = document.getElementById(`answer${questionNumber}`).value.trim();
+            const correctAnswer = answers[questionNumber];
+            const resultDiv = document.getElementById(`result${questionNumber}`);
+
+            // Normalize answers for comparison
+            const normalizeAnswer = (answer) => {
+                return answer.toLowerCase().replace(/\s/g, '').replace(/\*/g, '');
+            };
+
+            const isCorrect = normalizeAnswer(userAnswer) === normalizeAnswer(correctAnswer);
+
+            if (isCorrect) {
+                resultDiv.innerHTML = `
+                    <div class="bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded">
+                        <div class="flex items-center">
+                            <span class="text-xl mr-2">✅</span>
+                            <div>
+                                <p class="font-semibold">Benar!</p>
+                                <p class="text-sm">Jawaban Anda: ${userAnswer}</p>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                
+                // Update progress if this is the first correct answer for this question
+                if (!resultDiv.dataset.answered) {
+                    correctAnswers++;
+                    resultDiv.dataset.answered = 'true';
+                    
+                    // Update level scores
+                    const level = levels[questionNumber];
+                    if (level === 'mudah') easyScore++;
+                    else if (level === 'sedang') mediumScore++;
+                    else if (level === 'sulit') hardScore++;
+                    
+                    updateProgress();
+                }
+            } else {
+                resultDiv.innerHTML = `
+                    <div class="bg-red-100 border border-red-400 text-red-700 px-4 py-3 rounded">
+                        <div class="flex items-center">
+                            <span class="text-xl mr-2">❌</span>
+                            <div>
+                                <p class="font-semibold">Belum tepat!</p>
+                                <p class="text-sm">Jawaban Anda: ${userAnswer}</p>
+                                <p class="text-sm">Coba periksa kembali langkah-langkah penyelesaiannya.</p>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+
+            resultDiv.classList.remove('hidden');
+        }
+
+        function updateProgress() {
+            const progressBar = document.getElementById('progress-bar');
+            const progressText = document.getElementById('progress-text');
+            const easyScoreEl = document.getElementById('easy-score');
+            const mediumScoreEl = document.getElementById('medium-score');
+            const hardScoreEl = document.getElementById('hard-score');
+            
+            const percentage = (correctAnswers / totalQuestions) * 100;
+
+            progressBar.style.width = percentage + '%';
+            progressText.textContent = `${correctAnswers}/${totalQuestions} Selesai`;
+            
+            easyScoreEl.textContent = easyScore;
+            mediumScoreEl.textContent = mediumScore;
+            hardScoreEl.textContent = hardScore;
+
+            if (correctAnswers === totalQuestions) {
+                setTimeout(() => {
+                    alert('🎉 Selamat! Anda telah menyelesaikan semua soal latihan dengan benar!');
+                }, 500);
+            }
+        }
+
+        function showMethod(methodName) {
+            // Hide all method contents
+            const methodContents = document.querySelectorAll('.method-content');
+            methodContents.forEach(content => {
+                content.classList.add('hidden');
+            });
+
+            // Remove active class from all method tabs
+            const methodTabs = document.querySelectorAll('.method-tab');
+            methodTabs.forEach(tab => {
+                tab.classList.remove('text-purple-600', 'border-b-2', 'border-purple-600');
+                tab.classList.add('text-gray-500');
+            });
+
+            // Show selected method content
+            document.getElementById(`method-${methodName}`).classList.remove('hidden');
+
+            // Add active class to clicked method tab
+            event.target.classList.remove('text-gray-500');
+            event.target.classList.add('text-purple-600', 'border-b-2', 'border-purple-600');
+        }
+
+        function filterExamples(type) {
+            const examples = document.querySelectorAll('.example-item');
+            const buttons = document.querySelectorAll('.filter-btn');
+
+            // Update button styles
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-blue-500', 'text-white');
+                btn.classList.add('bg-gray-200', 'text-gray-700');
+            });
+            event.target.classList.remove('bg-gray-200', 'text-gray-700');
+            event.target.classList.add('bg-blue-500', 'text-white');
+
+            // Filter examples
+            examples.forEach(example => {
+                if (type === 'all' || example.dataset.type === type) {
+                    example.style.display = 'block';
+                } else {
+                    example.style.display = 'none';
+                }
+            });
+        }
+
+        function filterLevel(level) {
+            const exercises = document.querySelectorAll('.exercise-item');
+            const buttons = document.querySelectorAll('.level-btn');
+
+            // Update button styles
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-green-500', 'text-white');
+                btn.classList.add('bg-gray-200', 'text-gray-700');
+            });
+            event.target.classList.remove('bg-gray-200', 'text-gray-700');
+            event.target.classList.add('bg-green-500', 'text-white');
+
+            // Filter exercises
+            exercises.forEach(exercise => {
+                if (level === 'all' || exercise.dataset.level === level) {
+                    exercise.style.display = 'block';
+                } else {
+                    exercise.style.display = 'none';
+                }
+            });
+        }
+
+        // Prevent form submission on Enter key
+        document.addEventListener('keypress', function(e) {
+            if (e.key === 'Enter' && e.target.tagName === 'INPUT') {
+                e.preventDefault();
+                const questionNumber = e.target.id.replace('answer', '');
+                checkAnswer(parseInt(questionNumber));
+            }
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'98ad84de56bace73',t:'MTc1OTg0MTM3Mi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
+    
+  </body>
+  
+</html>
